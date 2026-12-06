@@ -1,0 +1,79 @@
+{
+  "health": {
+    "status": "UP",
+    "groups": [
+      "liveness",
+      "readiness"
+    ]
+  },
+  "cases": [
+    {
+      "text": "I love this excellent product",
+      "pythonProbability": 0.9860832733789395,
+      "java": {
+        "model": "sst2-tfidf-logreg-v1",
+        "positiveProbability": 0.9860832733789395,
+        "sentiment": "positive",
+        "matchedFeatures": 5,
+        "pod": "a843c36359a8"
+      },
+      "absoluteDifference": 0.0
+    },
+    {
+      "text": "I hate this terrible service",
+      "pythonProbability": 0.04013919905299118,
+      "java": {
+        "model": "sst2-tfidf-logreg-v1",
+        "positiveProbability": 0.04013919905299119,
+        "sentiment": "negative",
+        "matchedFeatures": 4,
+        "pod": "a843c36359a8"
+      },
+      "absoluteDifference": 6.938893903907228e-18
+    },
+    {
+      "text": "The movie was not good",
+      "pythonProbability": 0.06598334706476543,
+      "java": {
+        "model": "sst2-tfidf-logreg-v1",
+        "positiveProbability": 0.06598334706476544,
+        "sentiment": "negative",
+        "matchedFeatures": 8,
+        "pod": "a843c36359a8"
+      },
+      "absoluteDifference": 1.3877787807814457e-17
+    },
+    {
+      "text": "A wonderful and delightful film",
+      "pythonProbability": 0.9997954015041055,
+      "java": {
+        "model": "sst2-tfidf-logreg-v1",
+        "positiveProbability": 0.9997954015041055,
+        "sentiment": "positive",
+        "matchedFeatures": 4,
+        "pod": "a843c36359a8"
+      },
+      "absoluteDifference": 0.0
+    },
+    {
+      "text": "This is boring and disappointing",
+      "pythonProbability": 0.008387390384983753,
+      "java": {
+        "model": "sst2-tfidf-logreg-v1",
+        "positiveProbability": 0.008387390384983753,
+        "sentiment": "negative",
+        "matchedFeatures": 7,
+        "pod": "a843c36359a8"
+      },
+      "absoluteDifference": 0.0
+    }
+  ],
+  "blankInputStatus": 400,
+  "unknown": {
+    "model": "sst2-tfidf-logreg-v1",
+    "positiveProbability": 0.5,
+    "sentiment": "unknown",
+    "matchedFeatures": 0,
+    "pod": "a843c36359a8"
+  }
+}
