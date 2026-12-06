@@ -1,0 +1,17 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: sentiment-api
+  namespace: sentiment
+spec:
+  ingressClassName: traefik
+  rules:
+    - host: sentiment.local
+      http:
+        paths:
+          - path: /api
+            pathType: Prefix
+            backend:
+              service:
+                name: sentiment-api
+                port: {name: http}

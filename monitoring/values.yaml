@@ -1,0 +1,37 @@
+grafana:
+  nodeSelector: {kubernetes.io/hostname: sentiment-lab}
+  admin:
+    existingSecret: grafana-credentials
+    userKey: admin-user
+    passwordKey: admin-password
+  image:
+    repository: grafana/grafana
+    tag: 12.3.0
+  service: {type: NodePort, nodePort: 31800}
+  persistence: {enabled: true, size: 1Gi}
+  resources:
+    requests: {cpu: 100m, memory: 192Mi}
+    limits: {memory: 512Mi}
+  sidecar:
+    dashboards: {enabled: true, searchNamespace: ALL}
+prometheus:
+  service: {type: NodePort, nodePort: 31890}
+  prometheusSpec:
+    nodeSelector: {kubernetes.io/hostname: sentiment-lab}
+    retention: 2h
+    scrapeInterval: 15s
+    evaluationInterval: 15s
+    resources:
+      requests: {cpu: 200m, memory: 256Mi}
+      limits: {memory: 1Gi}
+    storageSpec:
+      volumeClaimTemplate:
+        spec:
+          accessModes: [ReadWriteOnce]
+          resources:
+            requests: {storage: 2Gi}
+alertmanager: {enabled: false}
+kubeEtcd: {enabled: false}
+kubeControllerManager: {enabled: false}
+kubeScheduler: {enabled: false}
+kubeProxy: {enabled: false}

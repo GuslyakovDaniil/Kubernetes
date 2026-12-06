@@ -1,0 +1,24 @@
+{
+  "model": "sst2-tfidf-logreg-v1",
+  "dataset": "GLUE SST-2",
+  "trainRows": 67349,
+  "validationRows": 872,
+  "features": 30000,
+  "validationAccuracy": 0.8096330275229358,
+  "validationF1": 0.821505376344086,
+  "confusionMatrix": [
+    [
+      324,
+      104
+    ],
+    [
+      62,
+      382
+    ]
+  ],
+  "modelBytes": 1523039,
+  "modelSha256": "484f20f34bab92c9e619919bdbba78595247b501bbd789f57c3f0c20dce0f06f",
+  "datasetSha256": "d67e16fb55739c1b32cdce9877596db1c127dc322d93c082281f64057c16deaa",
+  "sklearnVersion": "1.7.2",
+  "splitPolicy": "Official train for fitting; official dev for evaluation only. No tuning on dev."
+}

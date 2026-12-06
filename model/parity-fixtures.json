@@ -1,0 +1,22 @@
+[
+  {
+    "text": "I love this excellent product",
+    "positiveProbability": 0.9860832733789395
+  },
+  {
+    "text": "I hate this terrible service",
+    "positiveProbability": 0.04013919905299118
+  },
+  {
+    "text": "The movie was not good",
+    "positiveProbability": 0.06598334706476543
+  },
+  {
+    "text": "A wonderful and delightful film",
+    "positiveProbability": 0.9997954015041055
+  },
+  {
+    "text": "This is boring and disappointing",
+    "positiveProbability": 0.008387390384983753
+  }
+]

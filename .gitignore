@@ -1,0 +1,10 @@
+.local/
+model/data/
+credentials.json
+kubeconfig*.yaml
+state/
+tools/
+target/
+__pycache__/
+*.log
+SST-2.zip
